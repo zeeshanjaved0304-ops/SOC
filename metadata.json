@@ -1,0 +1,6 @@
+{
+  "name": "IUB Security Operation Center",
+  "description": "Real-time network, security, wireless, and distribution switch monitoring console for The Islamia University of Bahawalpur (IUB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
